@@ -32,6 +32,12 @@
 
 ## 🏢 Find Be Tech
 
+<p align="center">
+  <a href="https://findbetech.com.br/" target="_blank">
+    <img alt="Find Be Tech — clique para visitar o site" src="https://img.shields.io/badge/Find_Be_Tech-Visitar_site-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+</p>
+
 > *Mais que tecnologia, conectamos soluções.*
 
 Estúdio que cria plataformas digitais próprias e soluções sob medida. Alguns produtos:
@@ -42,8 +48,6 @@ Estúdio que cria plataformas digitais próprias e soluções sob medida. Alguns
 | **Kairós** | Aplicativo interativo de Bíblia |
 | **Spot** | Aplicativo de treinos (gratuito e premium) |
 | **Elo** | Em desenvolvimento |
-
-🔗 [findbetech.com.br](https://findbetech.com.br/)
 
 ---
 
@@ -90,27 +94,11 @@ Uso IA para acelerar a entrega, sem abrir mão de qualidade. Meu fluxo:
 
 ---
 
-## 📖 Estudando agora
-
-**Linux & Administração de Sistemas**
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Bash](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Vim](https://img.shields.io/badge/Vim-11AB00?style=for-the-badge&logo=vim&logoColor=white)
-
-**Containers & CI/CD**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
   <img height="180" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vilsonsouza&layout=compact&langs_count=7&theme=dracula&hide_border=true"/>
-  <img height="180" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=vilsonsouza&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&hide_border=true"/>
+  <img height="180" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=vilsonsouza&show_icons=true&theme=dracula&hide_border=true"/>
 </div>
 
 ---
