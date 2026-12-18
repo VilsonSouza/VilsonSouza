@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Vilson Souza, CEO da Find Be Tech, com o tucano dev, seu mascote"/>
+</p>
+
 <h1 align="center">Olá, eu sou o Vilson! 👋</h1>
 
 <p align="center">
