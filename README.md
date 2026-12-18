@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>CEO & Cofundador da <a href="https://findbetech.com.br/">Find Be Tech</a></strong><br/>
-  Assistente de TI · Back-End & DevOps · Desenvolvimento com IA
+  Assistente de TI · Back-End · Desenvolvimento com IA
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 ## 🙋 Sobre mim
 
 - 🚀 CEO e cofundador da **Find Be Tech**, estúdio de tecnologia brasileiro
-- 💻 Assistente de TI, em transição para **Back-End & DevOps**
+- 💻 Assistente de TI, em transição de carreira para **Inteligência Artificial e áreas afins**
 - 🤖 Construo produtos com **IA como parceira de engenharia**, com revisão humana, testes e segurança
 - 🎓 Análise e Desenvolvimento de Sistemas — Fatec Campinas
 - 📍 São Paulo, Brasil
