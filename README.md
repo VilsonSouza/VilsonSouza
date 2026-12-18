@@ -10,9 +10,6 @@
 </p>
 
 <p align="center">
-  <a href="https://findbetech.com.br/" target="_blank">
-    <img alt="Find Be Tech" src="https://img.shields.io/badge/Find_Be_Tech-CEO-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-  </a>
   <a href="https://www.linkedin.com/in/vilsonsouza/" target="_blank">
     <img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
@@ -34,7 +31,7 @@
 
 <p align="center">
   <a href="https://findbetech.com.br/" target="_blank">
-    <img alt="Find Be Tech — clique para visitar o site" src="https://img.shields.io/badge/Find_Be_Tech-Visitar_site-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+    <img alt="Find Be Tech — clique para visitar o site" src="assets/find-be-tech-logo.png" width="260"/>
   </a>
 </p>
 
