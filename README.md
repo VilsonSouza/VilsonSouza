@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>CEO & Cofundador da <a href="https://findbetech.com.br/">Find Be Tech</a></strong><br/>
-  Assistente de TI · Back-End · Desenvolvimento com IA
+  Engenharia de Software com IA · Back-End · Produtos digitais
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 ## 🙋 Sobre mim
 
 - 🚀 CEO e cofundador da **Find Be Tech**, estúdio de tecnologia brasileiro
-- 💻 Assistente de TI, em transição de carreira para **Inteligência Artificial e áreas afins**
+- 💻 Assistente de TI, aprofundando minha atuação em **Engenharia de Software aplicada a IA**
 - 🤖 Construo produtos com **IA como parceira de engenharia**, com revisão humana, testes e segurança
 - 🎓 Análise e Desenvolvimento de Sistemas — Fatec Campinas
 - 📍 São Paulo, Brasil
@@ -44,10 +44,21 @@ Estúdio que cria plataformas digitais próprias e soluções sob medida. Alguns
 
 | Produto | O que é |
 | --- | --- |
-| **Tostão** | Aplicativo de finanças pessoais |
+| **Tostão** | Assistente de finanças pessoais com IA |
 | **Kairós** | Aplicativo interativo de Bíblia |
 | **Spot** | Aplicativo de treinos (gratuito e premium) |
-| **Elo** | Em desenvolvimento |
+| **Elo** | Aplicativo de escalas para igrejas (em desenvolvimento) |
+
+---
+
+## 🧪 Projetos pessoais
+
+| Projeto | O que é | Status |
+| --- | --- | --- |
+| **Subgrave** | App Android controlador MIDI para synth bass e efeitos | Em desenvolvimento |
+| **Trilha** | App Android de virtual studio: separa faixas, ajusta o volume de cada uma e troca o tom, tudo offline | Em desenvolvimento |
+
+> 🔒 O código-fonte dos projetos fica em repositórios privados. Demonstrações e detalhes técnicos sob solicitação.
 
 ---
 
