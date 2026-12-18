@@ -115,9 +115,3 @@ Uso IA para acelerar a entrega, sem abrir mão de qualidade. Meu fluxo:
   <img height="180" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vilsonsouza&layout=compact&langs_count=7&theme=dracula&hide_border=true"/>
   <img height="180" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=vilsonsouza&show_icons=true&theme=dracula&hide_border=true"/>
 </div>
-
----
-
-<p align="center">
-  <img alt="Visitantes do perfil" src="https://komarev.com/ghpvc/?username=vilsonsouza&color=blueviolet&style=flat-square&label=Visitantes+do+perfil"/>
-</p>
