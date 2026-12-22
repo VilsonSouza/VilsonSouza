@@ -1,12 +1,10 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Vilson Souza, CEO da Find Be Tech, com a coruja dev, seu mascote"/>
+  <a href="https://findbetech.com.br/" target="_blank"><img src="assets/hero.svg" width="100%" alt="Vilson Souza, CEO da Find Be Tech, com o Clawd, o pet do Claude, em pixel art"/></a>
 </p>
-
-<h1 align="center">Olá, eu sou o Vilson! 👋</h1>
 
 <p align="center">
   <strong>CEO & Cofundador da <a href="https://findbetech.com.br/">Find Be Tech</a></strong><br/>
-  Engenharia de Software com IA · Back-End · Produtos digitais
+  Engenharia de Software com IA · Produtos digitais
 </p>
 
 <p align="center">
@@ -26,7 +24,7 @@
 
 ## 🙋 Sobre mim
 
-- 🚀 CEO e cofundador da **Find Be Tech**, estúdio de tecnologia brasileiro
+- 🚀 CEO e cofundador da **[Find Be Tech](https://findbetech.com.br/)**, estúdio de tecnologia brasileiro
 - 💻 Assistente de TI, aprofundando minha atuação em **Engenharia de Software aplicada a IA**
 - 🤖 Construo produtos com **IA como parceira de engenharia**, com revisão humana, testes e segurança
 - 🎓 Análise e Desenvolvimento de Sistemas — Fatec Campinas
@@ -34,13 +32,23 @@
 
 ---
 
-## 🏢 Find Be Tech
+## 🤖 Desenvolvimento com IA & Vibe Coding
 
-<p align="center">
-  <a href="https://findbetech.com.br/" target="_blank">
-    <img alt="Find Be Tech — visitar o site" src="assets/find-be-tech-badge.svg"/>
-  </a>
-</p>
+Uso IA para acelerar a entrega, sem abrir mão de qualidade. Meu fluxo:
+
+- **Especificar antes de gerar:** requisitos e critérios de aceite claros antes do primeiro prompt
+- **Revisar tudo:** nenhum código gerado entra sem leitura, testes e revisão humana
+- **Segurança e LGPD desde o início:** segredos fora do código, dados pessoais minimizados
+- **Qualidade contínua:** testes automatizados e CI/CD antes de cada liberação
+- **Automação com MCP:** integração de assistentes a ferramentas e dados via Model Context Protocol
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+
+---
+
+## 🏢 [Find Be Tech](https://findbetech.com.br/)
 
 > *Mais que tecnologia, conectamos soluções.*
 
@@ -63,22 +71,6 @@ Estúdio que cria plataformas digitais próprias e soluções sob medida. Alguns
 | **Trilha** | App Android de virtual studio: separa faixas, ajusta o volume de cada uma e troca o tom, tudo offline | Em desenvolvimento |
 
 > 🔒 O código-fonte dos projetos fica em repositórios privados. Demonstrações e detalhes técnicos sob solicitação.
-
----
-
-## 🤖 Desenvolvimento com IA & Vibe Coding
-
-Uso IA para acelerar a entrega, sem abrir mão de qualidade. Meu fluxo:
-
-- **Especificar antes de gerar:** requisitos e critérios de aceite claros antes do primeiro prompt
-- **Revisar tudo:** nenhum código gerado entra sem leitura, testes e revisão humana
-- **Segurança e LGPD desde o início:** segredos fora do código, dados pessoais minimizados
-- **Qualidade contínua:** testes automatizados e CI/CD antes de cada liberação
-- **Automação com MCP:** integração de assistentes a ferramentas e dados via Model Context Protocol
-
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-191919?style=for-the-badge&logo=anthropic&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
 
 ---
 
@@ -115,3 +107,7 @@ Uso IA para acelerar a entrega, sem abrir mão de qualidade. Meu fluxo:
   <img height="180" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vilsonsouza&layout=compact&langs_count=7&theme=dracula&hide_border=true"/>
   <img height="180" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=vilsonsouza&show_icons=true&theme=dracula&hide_border=true"/>
 </div>
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Clawd correndo pelo rodapé"/>
+</p>
