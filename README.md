@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://findbetech.com.br/" target="_blank"><img src="assets/hero.svg" width="100%" alt="Vilson Souza, CEO da Find Be Tech, com o Clawd, o pet do Claude, em pixel art"/></a>
+  <a href="https://findbetech.com.br/" target="_blank"><img src="assets/hero.svg?v=2" width="100%" alt="Vilson Souza, CEO da Find Be Tech, com o Clawd, o pet do Claude, em pixel art"/></a>
 </p>
 
 <p align="center">
@@ -109,5 +109,5 @@ Estúdio que cria plataformas digitais próprias e soluções sob medida. Alguns
 </div>
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Clawd correndo pelo rodapé"/>
+  <img src="assets/footer.svg?v=2" width="100%" alt="Clawd correndo pelo rodapé"/>
 </p>
