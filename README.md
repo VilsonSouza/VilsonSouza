@@ -99,14 +99,6 @@ Estúdio que cria plataformas digitais próprias e soluções sob medida. Alguns
 ![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-282A2E?style=for-the-badge&logo=githubactions&logoColor=367CFE)
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="180" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vilsonsouza&layout=compact&langs_count=7&theme=dracula&hide_border=true"/>
-  <img height="180" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=vilsonsouza&show_icons=true&theme=dracula&hide_border=true"/>
-</div>
 
 <p align="center">
   <img src="assets/footer.svg?v=2" width="100%" alt="Clawd correndo pelo rodapé"/>
